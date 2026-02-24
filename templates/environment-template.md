@@ -28,7 +28,7 @@ One sentence on this environment tier's role.
 
 ## References (linked artifacts)
 
-- Hardware: [components/hardware/<file>.md]
-- Software: [components/software/<file>.md]
-- Guides: [guides/<file>.md]
-- Playbooks: [playbooks/<file>.md]
+- Hardware: `components/hardware/<file>.md`
+- Software: `components/software/<file>.md`
+- Guides: `guides/<file>.md`
+- Playbooks: `playbooks/<file>.md`

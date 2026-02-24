@@ -5,13 +5,35 @@ Modular docs for building **local-first AI systems**.
 > **At a glance:** compose docs by swapping components.
 > `components → guides → playbooks` (`snippets` optional)
 
-## Start Here
+## 🚀 Start Here
 
-1. [packages/quickstart-v1/NAVIGATION.md](packages/quickstart-v1/NAVIGATION.md) (required vs optional map)
-2. [packages/quickstart-v1/START_HERE.md](packages/quickstart-v1/START_HERE.md)
-3. [packages/quickstart-v1/README.md](packages/quickstart-v1/README.md) (required deliverables)
-4. [packages/quickstart-v1/PLAN_4_WEEKS.md](packages/quickstart-v1/PLAN_4_WEEKS.md) (implementation plan)
-5. Open one small PR.
+> **Minimum resources to begin:**
+>
+> | Resource | Requirement |
+> |---|---|
+> | **Hardware** | Mac mini M4 24GB (or equivalent with 16GB+ RAM) |
+> | **Software** | Git, Ollama, a text editor |
+> | **Time** | ~2 hours for Week 1 deliverables |
+> | **Access** | GitHub repo write access |
+>
+> **Don't have the hardware?** You can still contribute model cards, guides, and playbooks using documentation review alone.
+
+### Week 1 — Ship Your First Artifacts
+
+> **Goal:** Ship **1 model card + 1 guide + 1 playbook** that pass template checks.
+>
+> → **[START_HERE.md](packages/quickstart-v1/START_HERE.md)** — step-by-step for your first PR
+
+### Full Roadmap — 4 Weeks to Complete Package
+
+> **Goal:** Deliver a minimal but complete modular documentation system.
+>
+> → **[PLAN_4_WEEKS.md](packages/quickstart-v1/PLAN_4_WEEKS.md)** — week-by-week workplan with exit criteria
+
+### Other entry points
+
+- [NAVIGATION.md](packages/quickstart-v1/NAVIGATION.md) — required vs optional map
+- [Deliverables Hub](packages/quickstart-v1/README.md) — track what's shipped
 
 ## How modular works
 

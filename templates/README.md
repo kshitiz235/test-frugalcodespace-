@@ -8,14 +8,14 @@
 
 ## Stage-2 starter templates (minimal)
 
-4. `inference-stack-template.md`
-2. `hardware-profile-template.md`
-3. `technology-pattern-template.md`
-4. `environment-template.md`
+- `inference-stack-template.md`
+- `hardware-profile-template.md`
+- `technology-pattern-template.md`
+- `environment-template.md`
 
 ## Meta template
 
-8. `skill-template.md` — use this to create new skills in `.skills/`
+- `skill-template.md` — use this to create new skills in `.skills/`
 
 These templates are intentionally simple for quick start. Feel free to evolve them as real usage reveals better structure.
 
