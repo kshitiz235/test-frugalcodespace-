@@ -1,0 +1,34 @@
+# Contributing
+
+This repo is optimized for fast, high-quality documentation contributions.
+
+## Contribution flow
+1. Choose a task from [packages/quickstart-v1/README.md](packages/quickstart-v1/README.md).
+2. Build/update artifact using the matching template.
+3. Validate commands, links, and constraints.
+4. Open PR with one focused change set.
+
+## Branch naming
+- `docs/<topic>`
+- `guide/<topic>`
+- `playbook/<topic>`
+- `model/<topic>`
+
+## PR title format
+- `model-card: <title>`
+- `guide: <title>`
+- `playbook: <title>`
+- `docs: <title>`
+
+## PR checklist (required)
+- [ ] No placeholders (`TBD`, `...`)
+- [ ] Correct template used
+- [ ] Guide includes verification + rollback
+- [ ] Playbook includes trigger + escalation + rollback
+- [ ] Constraints documented (hardware + environment fit)
+- [ ] Links to related artifacts included
+
+## Review expectations
+- Keep PRs small and reviewable.
+- Human review is mandatory before merge.
+- Skill-generated content is draft-only until verified.
