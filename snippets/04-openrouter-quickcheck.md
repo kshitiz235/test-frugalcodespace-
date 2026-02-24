@@ -1,9 +1,11 @@
 # Snippet: OpenRouter Quick Check
 
 ## Purpose
+
 Verify OpenRouter is available when local inference hardware is unavailable.
 
 ## Commands
+
 ```bash
 export OPENROUTER_API_KEY="<your-key>"
 curl https://openrouter.ai/api/v1/chat/completions \
@@ -16,9 +18,11 @@ curl https://openrouter.ai/api/v1/chat/completions \
 ```
 
 ## Verification
+
 - API returns a valid JSON completion
 - No auth/rate-limit errors on baseline call
 
 ## Linked components
-- `components/software/openrouter.md`
-- `components/environments/development.md`
+
+- [OpenRouter](../components/software/openrouter.md)
+- [Development](../components/environments/development.md)
